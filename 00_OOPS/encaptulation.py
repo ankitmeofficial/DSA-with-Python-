@@ -1,6 +1,8 @@
 # encapsulation 
 # inside the atm machine you can deposite and view the balance but can not see the how it work inside the atm 
 # make a varibale which is private variable 
+# to make a privae varibale we use .__   just before the varialbe and after self word
+
 class Bank:
     def __init__(self , amount):
         self.__amount=amount
